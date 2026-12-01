@@ -1,0 +1,265 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eaeaea;
+  text-align: left;
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+
+  /*Mobile (Tablet)*/
+  @media (max-width: 1500px) {
+    #navbar {
+      display: none;
+    }
+
+    main {
+      width: 96%;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: 50% 50%;
+      grid-gap: 10px;
+    }
+
+    #navbar {
+      clear: both;
+      width: 100%;
+      background: rgba(0, 0, 0, 0);
+      margin: 1em 0 0;
+      display: flex;
+      flex-direction: column;
+      border: none;
+      border-radius: 0;
+    }
+
+    #navbar ul {
+      width: 100%;
+      list-style-type: none;
+      margin: 0 -1em 1em;
+    }
+
+    #navbar h3 {
+      display: none;
+    }
+
+    #navbar ul li {
+      width: 25%;
+      margin-bottom: 0em;
+    }
+
+    #navbar ul li a {
+      display: block;
+      text-decoration: none;
+      padding: 0.5em 1em;
+      color: rgb(0, 0, 0);
+      background-color: #ffedcf;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 8px rgba(0, 0, 0, 0.1);
+      border: 0.25em groove #eceae0;
+      border-radius: 0.5em;
+    }
+
+    #navbar ul li a.current {
+      color: rgb(255, 0, 0);
+      margin-bottom: 0;
+      background-color: #ffedcf;
+      border: 0.25em groove rgb(255, 125, 125);
+    }
+
+    #navbar ul li a:hover {
+      font-weight: bold;
+      color: red;
+      margin-left: 0.25em;
+      border: 0.25em groove rgb(255, 125, 125);
+    }
+  }
+
+  /*Mobile (Phone, body spans full width)*/
+  @media (max-width: 1000px) {
+    width: 100%;
+
+    main {
+      width: 90%;
+      padding: 0 5% 2%;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: 100%;
+      grid-gap: 10px;
+    }
+  }
+}
+
+.top {
+  background: #FFAC89;
+  margin-top: 1em;
+  border-radius: 1em 1em 0 0;
+  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.1);
+}
+
+main {
+  width: 84%;
+  background: #fbfbfc;
+  float: right;
+  padding: 0 2% 2%;
+  border-radius: 0 0 1em 1em;
+  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.1);
+}
+
+/*Grid*/
+.grid-container {
+  display: grid;
+  grid-template-columns: 33% 33% 33%;
+  grid-gap: 10px;
+}
+
+.grid-container>div {
+  padding: 1em;
+  background: #eaeaea;
+  border-radius: 1%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.grid-container>div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.grid-container>.full_width {
+  grid-column: 1 / -1;
+}
+/*---------*/
+
+/*Text*/
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+}
+/*---------*/
+
+/*Headers*/
+h1 {
+  margin: 0;
+  font-size: 250%;
+  text-align: center;
+}
+
+h1>a {
+  color: #000;
+  text-decoration: none;
+  transition: all 0.1s ease;
+}
+
+h1>a:hover {
+  color: red;
+  transition: all 0.1s ease;
+}
+
+h4 {
+  margin: 0;
+  font-size: 100%;
+  text-align: center;
+  color: #565656;
+}
+/*---------*/
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+footer {
+  font-size: 80%;
+  color: #ffffff;
+  background: #3d3d3d;
+  clear: both;
+  margin-top: 55%;
+  padding-top: 1em;
+  padding-bottom: 1em;
+  text-align: center;
+  border-radius: 1em 1em 1em 1em;
+  margin-bottom: 1em;
+}
+
+a:hover {
+  font-weight: bold;
+}
+
+/*List*/
+ul {
+  display: inline-block;
+  list-style: square;
+  text-align: left;
+  margin-top: -0.5%;
+  color: #3d3d3d;
+}
+
+li>a {
+  color: black;
+}
+
+li>a:hover {
+  font-weight: bold;
+  color: red;
+}
+/*---------*/
+
+/*Navigation bar*/
+#navbar {
+  float: left;
+  width: 9%;
+  background: #ffedcf;
+  margin: 1%;
+  border: 0.25em groove #eceae0;
+  border-radius: 0.5em;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.1);
+}
+
+#navbar ul {
+  list-style-type: none;
+  width: 80%;
+  padding-left: 1em;
+}
+
+#navbar h3 {
+  margin-left: 1em;
+  float: left;
+}
+
+#navbar ul li {
+  float: left;
+  width: 100%;
+  margin-bottom: 0em;
+}
+
+#navbar ul li a {
+  display: block;
+  text-decoration: none;
+  padding: 0.5em 0em;
+  color: rgb(0, 0, 0);
+  transition: all 0.3s ease;
+}
+
+#navbar ul li a.current {
+  color: rgb(255, 0, 0);
+  margin-left: 0.25em;
+  background-color: #ffedcf;
+}
+
+#navbar ul li a:hover {
+  font-weight: bold;
+  color: red;
+  margin-left: 0.25em;
+}
